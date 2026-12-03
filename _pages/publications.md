@@ -46,8 +46,6 @@ Collaborating authors including **Rusi Wang**. When do local government subsidie
 
 **Rusi Wang**, Chi Xie\*. Second-best congestion pricing in dynamic traffic networks: A bilevel optimization model with a convex dynamic user equilibrium formulation.
 
-Collaborating authors including **Rusi Wang**. Resilient subsidy allocation for the China–Europe multimodal freight network under global disruption scenarios.
-
 <h1 style="border-bottom: 1px solid var(--rw-line, #e1e4e8); padding-bottom: 0.5em; margin-bottom: 0.3em; margin-top: 30px;">Earlier Publications</h1>
 
 **Rusi Wang**, Jingyu Huang\*. Interior noise prediction of inter-coach space of high-speed maglev trains based on wavenumber decomposition on aerodynamic excitation. *Noise & Vibration Worldwide*, 2024, 55(6-7): 304-321. [[DOI](https://doi.org/10.1177/09574565241252989){:target="_blank"}][[View details](https://rusiwang99.github.io/publication/2024-05-28-Interior%20noise%20prediction%20of%20inter-coach%20space%20of%20high-speed%20maglev%20trains%20based%20on%20wavenumber%20decomposition%20on%20aerodynamic%20excitation)] (EI, Scopus Q2)
