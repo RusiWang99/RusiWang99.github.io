@@ -74,7 +74,9 @@
   bottom: 135%;
   left: 0;
   width: max-content;
-  max-width: 720px;
+  max-width: 960px;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
   padding: 7px 10px;
   border-radius: 5px;
   background-color: #333;
@@ -179,6 +181,11 @@
     right: auto;
     left: 18px;
   }
+}
+
+.publication-author .publication-author-tooltip--positioned::after {
+  left: var(--publication-tooltip-arrow, 18px);
+  right: auto;
 }
 
 .page__lead {
