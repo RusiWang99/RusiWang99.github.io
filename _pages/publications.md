@@ -38,7 +38,7 @@ Chi Xie<sup>&#42;†</sup>, **Rusi Wang**, Dianlei Wang, Bo Zou, Xiaowen Fu, Xiq
 
 **Rusi Wang**, Chi Xie\*. A Nesterov-style convex programming model for dynamic user equilibrium with maximum entropy selection. *Planned journal submission.*
 
-Jiaqi He, Zhixiang Qi, **Rusi Wang**, Wen Zheng, Chi Xie, Der-Horng Lee\*. Impact of local subsidies for non-local cargo on total China Railway Express volume: Net increase versus displacement. *Planned journal submission.*
+Jiaqi He, Zhixiang Qi, **Rusi Wang**, Wen Zheng, Chi Xie, Der-Horng Lee\*. Impact of local subsidies for non-local cargo on total China Railway Express volume: Net increase versus displacement. *Planned journal submission.* [[View details](https://rusiwang99.github.io/publication/2026-12-07-Impact%20of%20local%20subsidies%20for%20non-local%20cargo%20on%20total%20China%20Railway%20Express%20volume%20Net%20increase%20versus%20displacement)]
 
 <h1 style="border-bottom: 1px solid var(--rw-line, #e1e4e8); padding-bottom: 0.5em; margin-bottom: 0.3em; margin-top: 30px;">Work in Progress</h1>
 
