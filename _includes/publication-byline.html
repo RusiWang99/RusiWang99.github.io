@@ -33,6 +33,6 @@
 
 {% if page.publication %}
   <p class="publication-details">
-    {{ page.publication.status }} <i>{{ page.publication.venue }}</i>, {{ page.publication.year }}{% if page.publication.details %}, {{ page.publication.details }}{% endif %}.
+    {{ page.publication.status }}{% if page.publication.venue %} <i>{{ page.publication.venue }}</i>{% endif %}{% if page.publication.year %}, {{ page.publication.year }}{% endif %}{% if page.publication.details %}, {{ page.publication.details }}{% endif %}.
   </p>
 {% endif %}
